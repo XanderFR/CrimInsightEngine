@@ -1,0 +1,251 @@
+{
+  "crime_signals": {
+    "crime_type": {
+      "description": "Primary classification of the offense",
+      "values": [
+        "violent",
+        "property",
+        "financial",
+        "cybercrime",
+        "drug_related",
+        "sexual_crime",
+        "public_order",
+        "organized_crime",
+        "other"
+      ]
+    },
+    "specific_crime": {
+      "description": "More specific type of offense",
+      "examples": [
+        "robbery",
+        "homicide",
+        "assault",
+        "fraud",
+        "burglary",
+        "carjacking",
+        "identity_theft",
+        "arson",
+        "vandalism",
+        "cyber_attack",
+        "drug_dealing",
+        "extortion",
+        "terrorism",
+        "sexual_assault"
+      ]
+    },
+    "violence_level": {
+      "description": "Degree of physical harm or threat involved",
+      "values": ["none", "threatened", "minor", "moderate", "severe", "fatal"]
+    },
+    "weapon_used": {
+      "description": "Type of weapon involved or implied",
+      "values": [
+        "none",
+        "knife",
+        "firearm",
+        "blunt_object",
+        "taser",
+        "vehicle",
+        "explosive",
+        "other"
+      ]
+    },
+    "planning_level": {
+      "description": "Level of premeditation or preparation",
+      "values": ["low", "moderate", "high", "opportunistic"]
+    },
+    "target_type": {
+      "description": "Type of victim or target",
+      "values": [
+        "individual",
+        "business",
+        "financial_institution",
+        "government",
+        "random",
+        "known_person",
+        "high_value_property"
+      ]
+    },
+    "location_type": {
+      "description": "Environment where crime occurred",
+      "values": [
+        "residential",
+        "commercial",
+        "public_space",
+        "online",
+        "institutional",
+        "industrial",
+        "transportation"
+      ]
+    },
+    "offender_behavior": {
+      "description": "Observed behavioral patterns during the crime",
+      "values": [
+        "evasion",
+        "aggression",
+        "coercion",
+        "deception",
+        "impulsivity",
+        "target_selection",
+        "surveillance_awareness",
+        "use_of_disguise",
+        "getaway_planning"
+      ]
+    },
+    "victim_relationship": {
+      "description": "Relationship between offender and victim",
+      "values": [
+        "stranger",
+        "acquaintance",
+        "family",
+        "intimate_partner",
+        "colleague",
+        "unknown"
+      ]
+    },
+    "motive_indicators": {
+      "description": "Possible motivations inferred from context",
+      "values": [
+        "financial_gain",
+        "revenge",
+        "power_control",
+        "sexual_gratification",
+        "emotional_distress",
+        "ideological",
+        "peer_approval",
+        "survival",
+        "unknown"
+      ]
+    },
+    "psychological_indicators": {
+      "description": "Cues about mental or emotional state of offender",
+      "values": [
+        "anger",
+        "stress",
+        "desperation",
+        "impulsivity",
+        "rational_calculation",
+        "lack_of_remorse",
+        "obsession",
+        "fear"
+      ]
+    },
+    "social_context": {
+      "description": "Broader social influences or environmental pressures",
+      "values": [
+        "peer_influence",
+        "family_issues",
+        "economic_pressure",
+        "social_isolation",
+        "group_dynamics",
+        "community_norms"
+      ]
+    },
+    "environmental_factors": {
+      "description": "External environmental conditions affecting the crime",
+      "values": [
+        "low_surveillance",
+        "high_crime_area",
+        "urban_density",
+        "community_disorganization",
+        "opportunity_structure",
+        "poor_lighting",
+        "crowded_area"
+      ]
+    },
+    "control_factors": {
+      "description": "Presence or absence of social or security controls",
+      "values": [
+        "weak_social_bonds",
+        "lack_of_guardianship",
+        "absence_of_authority",
+        "strong_controls"
+      ]
+    },
+    "evidence_of_learning": {
+      "description": "Indicators that behavior was learned, modeled, or repeated",
+      "values": [
+        "peer_modeled_behavior",
+        "repeat_offense",
+        "skill_development",
+        "training",
+        "none"
+      ]
+    },
+    "post_crime_behavior": {
+      "description": "Actions taken after the crime",
+      "values": [
+        "fleeing",
+        "concealment",
+        "return_to_scene",
+        "cooperation",
+        "escalation",
+        "cover_up",
+        "post_crime_communication"
+      ]
+    },
+    "offender_profile": {
+      "description": "Demographics and criminal history of the offender",
+      "values": [
+        "age_range",
+        "gender",
+        "criminal_history",
+        "gang_affiliation",
+        "socioeconomic_status",
+        "education_level"
+      ]
+    },
+    "victim_profile": {
+      "description": "Demographics, role, and relation of the victim",
+      "values": [
+        "age_group",
+        "relationship_to_offender",
+        "occupation_or_role",
+        "vulnerability_status",
+        "physical_condition"
+      ]
+    },
+    "crime_outcome": {
+      "description": "Observed consequences or impact of the crime",
+      "values": [
+        "financial_loss",
+        "physical_harm",
+        "property_damage",
+        "legal_action_taken",
+        "arrest_made",
+        "injury_severity"
+      ]
+    },
+    "law_enforcement_interaction": {
+      "description": "Interaction of offender with authorities",
+      "values": [
+        "arrested_on_scene",
+        "witness_present",
+        "report_filed",
+        "interrogation",
+        "surveillance_capture"
+      ]
+    },
+    "crime_network": {
+      "description": "Involvement of organized groups or accomplices",
+      "values": [
+        "solo_offender",
+        "small_group",
+        "organized_crime_syndicate",
+        "gang_affiliation",
+        "networked_collaboration"
+      ]
+    },
+    "temporal_factors": {
+      "description": "Time-related elements influencing the crime",
+      "values": [
+        "daytime",
+        "nighttime",
+        "weekday",
+        "weekend",
+        "holiday",
+        "seasonal_pattern"
+      ]
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "trait_theories": [
+    {
+      "id": "biochemical_theory",
+      "name": "Biochemical Theory",
+      "tags": [
+        "biological_factors",
+        "substance_influence",
+        "physiological_state"
+      ],
+      "keywords": [
+        "under_the_influence",
+        "intoxicated",
+        "drunk",
+        "high_on_drugs",
+        "substance_use",
+        "drug_use",
+        "alcohol_involved",
+        "toxicology_report",
+        "substance_abuse",
+        "impaired_judgment"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Substance use can impair judgment and increase likelihood of offending.",
+        "Alcohol and drugs are frequently linked to impulsive or violent acts.",
+        "Biological states can influence emotional regulation and behavior.",
+        "Chemical imbalances can contribute to aggression or instability.",
+        "Physiological conditions interact with environment to influence crime."
+      ]
+    },
+    {
+      "id": "genetic_theory",
+      "name": "Genetic Theory",
+      "tags": [
+        "heredity",
+        "predisposition",
+        "family_history"
+      ],
+      "keywords": [
+        "family_history_of_crime",
+        "repeat_offender_family",
+        "history_of_violence",
+        "known_for_violence",
+        "long_history",
+        "pattern_of_behavior",
+        "generational_crime",
+        "background_of_crime",
+        "prior_family_issues",
+        "criminal_background"
+      ],
+      "weight": 1.1,
+      "threshold": 1.5,
+      "facts": [
+        "Genetic predispositions may influence behavior tendencies.",
+        "Family history is associated with increased risk of offending.",
+        "Inherited traits can affect impulsivity and aggression.",
+        "Genetics interact with environmental influences.",
+        "Not all individuals with risk factors engage in crime."
+      ]
+    },
+    {
+      "id": "neurological_theory",
+      "name": "Neurological Theory",
+      "tags": [
+        "brain_function",
+        "cognitive_impairment",
+        "impulse_control"
+      ],
+      "keywords": [
+        "brain_injury",
+        "head_trauma",
+        "neurological_condition",
+        "mental_impairment",
+        "cognitive_issues",
+        "difficulty_controlling",
+        "lost_control",
+        "impulse_control_issues",
+        "erratic_behavior",
+        "unstable_behavior"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Brain impairments can affect decision-making and behavior.",
+        "Damage to impulse-control regions increases risk of aggression.",
+        "Neurological issues can impair emotional regulation.",
+        "Cognitive deficits reduce ability to assess consequences.",
+        "Brain function interacts with social and environmental factors."
+      ]
+    },
+    {
+      "id": "evolutionary_theory",
+      "name": "Evolutionary Theory",
+      "tags": [
+        "risk_behavior",
+        "competition",
+        "aggression"
+      ],
+      "keywords": [
+        "aggressive_behavior",
+        "dominance",
+        "competition",
+        "fight_for_control",
+        "territorial",
+        "risk_taking",
+        "confrontation",
+        "show_of_strength",
+        "intimidation",
+        "escalated_conflict"
+      ],
+      "weight": 1.0,
+      "threshold": 1.5,
+      "facts": [
+        "Aggression and risk-taking may have evolutionary roots.",
+        "Competition for resources can drive conflict.",
+        "Dominance behaviors influence interactions.",
+        "Some behaviors may be adaptive in certain contexts.",
+        "Biological tendencies interact with social environment."
+      ]
+    },
+    {
+      "id": "psychodynamic_theory",
+      "name": "Psychodynamic Theory",
+      "tags": [
+        "childhood_experience",
+        "emotional_conflict",
+        "personality"
+      ],
+      "keywords": [
+        "history_of_abuse",
+        "childhood_trauma",
+        "neglect",
+        "troubled_past",
+        "unstable_upbringing",
+        "emotional_issues",
+        "mental_health_history",
+        "psychological_issues",
+        "disturbed_behavior",
+        "unresolved_issues"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Early childhood experiences influence behavior.",
+        "Trauma and neglect are linked to antisocial outcomes.",
+        "Unresolved emotional conflicts affect actions.",
+        "Weak personality development may reduce self-control.",
+        "Internal struggles can manifest as deviant behavior."
+      ]
+    },
+    {
+      "id": "behavioral_theory",
+      "name": "Behavioral Theory",
+      "tags": [
+        "learning",
+        "reinforcement",
+        "imitation"
+      ],
+      "keywords": [
+        "learned_behavior",
+        "copied",
+        "influenced_by",
+        "modeled_after",
+        "peer_influence",
+        "repeated_behavior",
+        "pattern_of_crime",
+        "encouraged_by_others",
+        "group_influence",
+        "rewarded_behavior"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Behavior is learned through observation and imitation.",
+        "Actions that are rewarded are more likely to be repeated.",
+        "Peer and social influence shape behavior.",
+        "Patterns of reinforcement drive long-term actions.",
+        "Behavior can be modified through consequences."
+      ]
+    },
+    {
+      "id": "cognitive_theory",
+      "name": "Cognitive Theory",
+      "tags": [
+        "decision_making",
+        "perception",
+        "moral_reasoning"
+      ],
+      "keywords": [
+        "poor_judgment",
+        "bad_decision",
+        "misjudged",
+        "thought_it_was_ok",
+        "justified_actions",
+        "lack_of_judgment",
+        "irrational_decision",
+        "distorted_thinking",
+        "misinterpreted",
+        "decision_error"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Thought processes influence behavior and decisions.",
+        "Poor judgment increases likelihood of offending.",
+        "Cognitive distortions can justify criminal acts.",
+        "Perception of situations affects responses.",
+        "Reasoning ability influences outcomes."
+      ]
+    },
+    {
+      "id": "personality_theory",
+      "name": "Personality Theory",
+      "tags": [
+        "stable_traits",
+        "temperament",
+        "personality_risk_factors"
+      ],
+      "keywords": [
+        "low_conscientiousness",
+        "low_agreeableness",
+        "high_neuroticism",
+        "impulsive",
+        "risk_taker",
+        "manipulative",
+        "callous",
+        "antisocial_traits",
+        "temperament",
+        "personality_disorder"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Certain stable personality traits increase likelihood of offending.",
+        "Low conscientiousness and agreeableness are linked to antisocial behavior.",
+        "High neuroticism and impulsivity increase risk of crime.",
+        "Personality traits interact with environment to influence behavior.",
+        "Personality provides a long-term disposition toward deviance rather than a temporary state."
+      ]
+    },
+    {
+      "id": "moral_development_theory",
+      "name": "Moral Development Theory",
+      "tags": [
+        "ethics",
+        "moral_reasoning",
+        "cognitive_maturity"
+      ],
+      "keywords": [
+        "low_moral_reasoning",
+        "self_interest",
+        "no_remorse",
+        "ethical_immaturity",
+        "underdeveloped_conscience",
+        "did_not_understand_wrong",
+        "moral_deficiency",
+        "immature_judgment",
+        "preconventional_stage",
+        "moral_cognition"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Crime can result from underdeveloped moral reasoning.",
+        "Individuals at lower moral stages prioritize self-interest over societal rules.",
+        "Failure to internalize ethical norms increases likelihood of deviance.",
+        "Moral immaturity can persist into adolescence or adulthood.",
+        "Higher moral reasoning is linked to lower rates of offending."
+      ]
+    },
+    {
+      "id": "intelligence_theory",
+      "name": "Intelligence Theory",
+      "tags": [
+        "cognitive_capacity",
+        "IQ",
+        "problem_solving"
+      ],
+      "keywords": [
+        "low_iq",
+        "learning_difficulty",
+        "academic_failure",
+        "poor_problem_solving",
+        "impulsive_decision",
+        "misjudged_situation",
+        "school_dropout",
+        "cognitive_deficit",
+        "poor_reasoning",
+        "low_cognitive_ability"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Lower intelligence is associated with higher likelihood of offending.",
+        "Poor problem-solving and reasoning skills can contribute to criminal behavior.",
+        "Academic failure and school disengagement increase risk of crime.",
+        "Cognitive deficits interact with social environment to influence deviance.",
+        "Not all individuals with low IQ commit crimes, but it is a statistically significant risk factor."
+      ]
+    }
+  ]
+}

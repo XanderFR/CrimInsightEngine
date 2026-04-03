@@ -1,0 +1,598 @@
+{
+  "social_conflict_theories": [
+    {
+      "id": "conflict_theory",
+      "name": "Conflict Theory",
+      "tags": [
+        "class_conflict",
+        "power",
+        "inequality",
+        "social_control"
+      ],
+      "keywords": [
+        "power",
+        "inequality",
+        "class",
+        "control",
+        "dominant",
+        "resources",
+        "competition"
+      ],
+      "signal_mapping": [
+        "high_value_target",
+        "financial_gain",
+        "organized_crime"
+      ],
+      "secondary_signals": [
+        "urban_setting",
+        "low_guardianship",
+        "target_selection"
+      ],
+      "threshold": 3.0,
+      "facts": [
+        "Laws are created and enforced by groups with social and political power.",
+        "Criminal behavior is often linked to inequality and competition over resources.",
+        "Lower socioeconomic groups are more likely to be criminalized and surveilled.",
+        "Behaviors of powerful groups are less likely to be defined as criminal.",
+        "Crime can result from tension between social classes and unequal access to opportunities.",
+        "Legal definitions of crime can reflect the interests of dominant groups.",
+        "Marginalized populations are disproportionately affected by law enforcement practices."
+      ]
+    },
+    {
+      "id": "marxist_theory",
+      "name": "Marxist Theory",
+      "tags": [
+        "class_conflict",
+        "capitalism",
+        "economic_inequality",
+        "crime_rebellion"
+      ],
+      "keywords": [
+        "capitalism",
+        "class",
+        "inequality",
+        "exploitation",
+        "economic",
+        "rebellion",
+        "wealth"
+      ],
+      "signal_mapping": [
+        "financial_gain",
+        "high_value_target",
+        "fraud"
+      ],
+      "secondary_signals": [
+        "organized_crime",
+        "target_selection"
+      ],
+      "threshold": 3.0,
+      "facts": [
+        "Capitalist systems create economic inequality between classes.",
+        "Crime can emerge as a response to exploitation and deprivation among the working class.",
+        "The criminal justice system may serve the interests of the ruling class.",
+        "Economic pressure and lack of resources increase the likelihood of offending.",
+        "Corporate and white-collar crimes may be under-enforced compared to street crimes.",
+        "Class inequality contributes to social tension and criminal behavior.",
+        "Laws may protect property and wealth more than individuals."
+      ]
+    },
+    {
+      "id": "instrumental_marxist_theory",
+      "name": "Instrumental Marxist Theory",
+      "tags": [
+        "power_dynamics",
+        "law_as_tool",
+        "social_control",
+        "structural_harm"
+      ],
+      "keywords": [
+        "law",
+        "control",
+        "power",
+        "inequality",
+        "justice",
+        "elites",
+        "marginalized"
+      ],
+      "signal_mapping": [
+        "arrest",
+        "charged",
+        "organized_crime"
+      ],
+      "secondary_signals": [
+        "target_selection",
+        "financial_gain"
+      ],
+      "threshold": 3.0,
+      "facts": [
+        "The legal system is used as a tool by powerful groups to maintain control.",
+        "Some acts labeled as crime may be forms of resistance against inequality.",
+        "Systemic issues such as racism, sexism, and exploitation can be viewed as structural harms.",
+        "Criminalization can reflect political or economic interests rather than objective harm.",
+        "Actions by marginalized groups may be punished more harshly than similar actions by elites.",
+        "Social justice issues can be reframed as crimes depending on power dynamics.",
+        "Law enforcement priorities may align with protecting dominant group interests."
+      ]
+    },
+    {
+      "id": "structural_marxist_theory",
+      "name": "Structural Marxist Theory",
+      "tags": [
+        "capitalist_structure",
+        "systemic_inequality",
+        "institutional_power",
+        "law_and_economy"
+      ],
+      "keywords": [
+        "structure",
+        "system",
+        "inequality",
+        "capitalism",
+        "institutions",
+        "law",
+        "economic"
+      ],
+      "signal_mapping": [
+        "financial_gain",
+        "organized_crime",
+        "high_value_target"
+      ],
+      "secondary_signals": [
+        "urban_setting",
+        "target_selection"
+      ],
+      "threshold": 3.2,
+      "facts": [
+        "Legal systems are structured to maintain stability in capitalist economies.",
+        "Crime is influenced by structural inequalities built into economic systems.",
+        "Institutions such as courts and policing reinforce existing class structures.",
+        "Laws often support property rights and economic order.",
+        "Social inequality is reproduced through legal and political institutions.",
+        "Crime can arise from systemic pressures rather than individual choices alone.",
+        "Economic systems shape both opportunities for crime and responses to it."
+      ]
+    },
+    {
+      "id": "radical_feminist_theory",
+      "name": "Radical Feminist Theory",
+      "tags": [
+        "patriarchy",
+        "gender_inequality",
+        "violence_against_women",
+        "social_control"
+      ],
+      "keywords": [
+        "patriarchy",
+        "gender",
+        "violence",
+        "women",
+        "control",
+        "power",
+        "inequality"
+      ],
+      "signal_mapping": [
+        "sexual_crime",
+        "assault",
+        "coercion"
+      ],
+      "secondary_signals": [
+        "power_control",
+        "victim_vulnerability"
+      ],
+      "threshold": 2.8,
+      "facts": [
+        "Patriarchal structures contribute to gender inequality and victimization.",
+        "Women are disproportionately affected by crimes such as domestic violence and sexual assault.",
+        "Power imbalances between genders influence both offending and victimization.",
+        "Legal systems may historically underrepresent or minimize harms against women.",
+        "Gender roles and expectations can shape criminal behavior.",
+        "Male dominance in social institutions can influence law enforcement priorities.",
+        "Violence against women can be linked to broader systems of control and inequality."
+      ]
+    },
+    {
+      "id": "power-control_theory",
+      "name": "Power-Control Theory",
+      "tags": [
+        "family_structure",
+        "gendered_delinquency",
+        "parental_control",
+        "opportunity"
+      ],
+      "keywords": [
+        "family",
+        "control",
+        "gender",
+        "supervision",
+        "parent",
+        "household",
+        "power"
+      ],
+      "signal_mapping": [
+        "age_group",
+        "family",
+        "relationship_to_offender"
+      ],
+      "secondary_signals": [
+        "target_selection",
+        "low_guardianship"
+      ],
+      "threshold": 3.2,
+      "facts": [
+        "Family structure influences gender differences in delinquency.",
+        "Households with unequal parental power tend to impose stricter control on daughters than sons.",
+        "Boys are more likely to engage in risk-taking behavior when supervision is lower.",
+        "Egalitarian families show smaller gender gaps in delinquency.",
+        "Parental control levels influence opportunities for deviant behavior.",
+        "Economic roles within the household affect supervision and autonomy.",
+        "Gendered socialization impacts attitudes toward risk and rule-breaking."
+      ]
+    },
+    {
+      "id": "left_realism",
+      "name": "Left Realism",
+      "tags": [
+        "relative_deprivation",
+        "community_crime",
+        "social_inequality",
+        "victimization"
+      ],
+      "keywords": [
+        "deprivation",
+        "community",
+        "inequality",
+        "victim",
+        "crime",
+        "poverty",
+        "trust"
+      ],
+      "signal_mapping": [
+        "urban_setting",
+        "violent",
+        "theft"
+      ],
+      "secondary_signals": [
+        "low_guardianship",
+        "random_target"
+      ],
+      "threshold": 2.8,
+      "facts": [
+        "Crime is often driven by relative deprivation rather than absolute poverty.",
+        "Individuals compare their situation to others and may feel injustice or resentment.",
+        "Crime frequently occurs within disadvantaged communities.",
+        "Offenders and victims often come from similar socioeconomic backgrounds.",
+        "Street crime disproportionately affects lower-income populations.",
+        "Lack of trust in law enforcement can increase crime rates.",
+        "Social inequality and exclusion contribute to criminal behavior."
+      ]
+    },
+    {
+      "id": "deconstructionism",
+      "name": "Deconstructionism",
+      "tags": [
+        "language",
+        "crime_definition",
+        "power_dynamics",
+        "narrative_control"
+      ],
+      "keywords": [
+        "language",
+        "crime",
+        "definition",
+        "power",
+        "narrative",
+        "discourse",
+        "interpretation"
+      ],
+      "signal_mapping": [
+        "report_filed",
+        "charged",
+        "convicted"
+      ],
+      "secondary_signals": [
+        "witness_present",
+        "law_enforcement"
+      ],
+      "threshold": 3.5,
+      "facts": [
+        "Language shapes how crime and justice are defined and understood.",
+        "Legal definitions of crime can vary based on interpretation and context.",
+        "Power influences which narratives about crime are accepted.",
+        "Media and political discourse affect public perception of crime.",
+        "The meaning of laws can change depending on how they are framed.",
+        "Certain groups may be labeled as 'criminal' through discourse rather than behavior alone.",
+        "Legal outcomes can be influenced by how events are described and interpreted."
+      ]
+    },
+    {
+      "id": "peacemaking",
+      "name": "Peacemaking",
+      "tags": [
+        "restorative_justice",
+        "conflict_resolution",
+        "humanism",
+        "crime_reduction"
+      ],
+      "keywords": [
+        "peace",
+        "restorative",
+        "mediation",
+        "community",
+        "conflict",
+        "resolution",
+        "empathy"
+      ],
+      "signal_mapping": [
+        "cooperation",
+        "resolution",
+        "community"
+      ],
+      "secondary_signals": [
+        "report_filed",
+        "law_enforcement"
+      ],
+      "threshold": 3.5,
+      "facts": [
+        "Crime can be reduced through conflict resolution and restorative practices.",
+        "Punitive approaches may not address the root causes of criminal behavior.",
+        "Empathy, mediation, and reconciliation can prevent escalation of conflict.",
+        "Community-based solutions can be effective in reducing harm.",
+        "Violence is often linked to unresolved social or interpersonal conflict.",
+        "Humanistic approaches emphasize healing over punishment.",
+        "Restorative justice practices can reduce recidivism and improve outcomes."
+      ]
+    },
+    {
+      "id": "socialist_feminist_theory",
+      "name": "Socialist Feminist Theory",
+      "tags": [
+        "gender_inequality",
+        "class_conflict",
+        "capitalism",
+        "patriarchy",
+        "intersectionality"
+      ],
+      "keywords": [
+        "gender",
+        "class",
+        "inequality",
+        "capitalism",
+        "patriarchy",
+        "exploitation",
+        "intersection",
+        "power"
+      ],
+      "signal_mapping": [
+        "sexual_crime",
+        "financial_gain",
+        "exploitation"
+      ],
+      "secondary_signals": [
+        "power_control",
+        "victim_vulnerability",
+        "economic_pressure"
+      ],
+      "threshold": 3.0,
+      "facts": [
+        "Crime and deviance are shaped by the intersection of capitalism and patriarchy.",
+        "Women’s offending and victimization are linked to both economic marginalization and gender inequality.",
+        "Capitalist systems can exploit women’s labor, contributing to economic dependency and vulnerability.",
+        "Patriarchal structures influence patterns of violence, particularly against women and marginalized groups.",
+        "Crimes such as prostitution, theft, or fraud may be connected to survival under economic and gender oppression.",
+        "The criminal justice system may reflect both class bias and gender bias in enforcement and sentencing.",
+        "Social inequalities based on class and gender combine to shape opportunities, risks, and definitions of crime."
+      ]
+    },
+    {
+      "id": "right_realism",
+      "name": "Right Realism",
+      "tags": [
+        "individual_responsibility",
+        "social_control",
+        "deterrence",
+        "crime_prevention"
+      ],
+      "keywords": [
+        "self_control",
+        "deterrence",
+        "punishment",
+        "order",
+        "rational_choice",
+        "crime",
+        "control",
+        "individual",
+        "statistics"
+      ],
+      "signal_mapping": [
+        "repeat_offender",
+        "deterrence",
+        "arrest",
+        "convicted"
+      ],
+      "secondary_signals": [
+        "law_enforcement",
+        "surveillance",
+        "low_guardianship"
+      ],
+      "threshold": 3.0,
+      "facts": [
+        "Right realism emphasizes individual responsibility as the primary cause of crime.",
+        "Crime is often explained by low self-control and poor decision-making.",
+        "Official crime statistics are considered reliable indicators of crime patterns.",
+        "Fear of crime is viewed as rational and based on real risks.",
+        "Crime control should prioritize order through deterrence and punishment.",
+        "Policies such as increased policing and harsher sentencing are supported to reduce crime.",
+        "Legal definitions of crime are accepted without significant critique."
+      ]
+    },
+    {
+      "id": "cultural_criminology",
+      "name": "Cultural Criminology",
+      "tags": [
+        "culture",
+        "media",
+        "identity",
+        "symbolism",
+        "emotion"
+      ],
+      "keywords": [
+        "culture",
+        "media",
+        "identity",
+        "subculture",
+        "symbolism",
+        "emotion",
+        "meaning",
+        "rebellion",
+        "style"
+      ],
+      "signal_mapping": [
+        "media_attention",
+        "subculture",
+        "symbolic_act",
+        "rebellion_expression"
+      ],
+      "secondary_signals": [
+        "urban_setting",
+        "peer_group",
+        "public_space"
+      ],
+      "threshold": 3.2,
+      "facts": [
+        "Crime is shaped by cultural meanings, symbolism, and social identity.",
+        "Media plays a significant role in constructing and amplifying perceptions of crime.",
+        "Criminal acts can be forms of expression, resistance, or identity formation.",
+        "Emotions such as anger, thrill, or frustration can motivate deviant behavior.",
+        "Subcultures may develop values that conflict with dominant social norms.",
+        "Crime and control are influenced by cultural dynamics and social context.",
+        "The line between crime and culture can be blurred depending on interpretation."
+      ]
+    },
+    {
+      "id": "postmodern_criminology",
+      "name": "Postmodern Criminology",
+      "tags": [
+        "postmodernism",
+        "power",
+        "language",
+        "relativism",
+        "social_construction"
+      ],
+      "keywords": [
+        "power",
+        "language",
+        "discourse",
+        "narrative",
+        "truth",
+        "interpretation",
+        "relativism",
+        "construction"
+      ],
+      "signal_mapping": [
+        "media_framing",
+        "legal_language",
+        "narrative_conflict",
+        "report_filed"
+      ],
+      "secondary_signals": [
+        "law_enforcement",
+        "witness_present",
+        "charged"
+      ],
+      "threshold": 3.5,
+      "facts": [
+        "Crime and justice are socially constructed through language and discourse.",
+        "There is no single objective truth about crime, only multiple interpretations.",
+        "Power influences which narratives about crime are accepted or rejected.",
+        "Media and institutions shape public understanding of criminal behavior.",
+        "Legal definitions of crime are fluid and subject to change.",
+        "Different groups may experience and interpret crime in different ways.",
+        "The meaning of crime depends on context, perspective, and power relations."
+      ]
+    },
+    {
+      "id": "critical_race_theory",
+      "name": "Critical Race Theory",
+      "tags": [
+        "race",
+        "systemic_bias",
+        "inequality",
+        "power",
+        "justice"
+      ],
+      "keywords": [
+        "race",
+        "racism",
+        "bias",
+        "inequality",
+        "discrimination",
+        "power",
+        "justice",
+        "systemic"
+      ],
+      "signal_mapping": [
+        "racial_profiling",
+        "disproportionate_policing",
+        "sentencing_disparity",
+        "arrest"
+      ],
+      "secondary_signals": [
+        "law_enforcement",
+        "charged",
+        "convicted"
+      ],
+      "threshold": 3.2,
+      "facts": [
+        "The criminal justice system can reflect and reproduce racial inequalities.",
+        "Racial minorities may be disproportionately targeted by law enforcement.",
+        "Systemic racism influences policing, sentencing, and incarceration patterns.",
+        "Legal structures may reinforce existing racial hierarchies.",
+        "Crime data must be interpreted in the context of historical and social inequality.",
+        "Experiences of crime and justice differ across racial groups.",
+        "Power and race intersect to shape definitions and responses to crime."
+      ]
+    },
+    {
+      "id": "state_corporate_crime_theory",
+      "name": "State-Corporate Crime Theory",
+      "tags": [
+        "state_power",
+        "corporate_power",
+        "institutional_crime",
+        "systemic_harm"
+      ],
+      "keywords": [
+        "state",
+        "corporation",
+        "power",
+        "institution",
+        "policy",
+        "harm",
+        "regulation",
+        "collusion"
+      ],
+      "signal_mapping": [
+        "government_action",
+        "corporate_action",
+        "policy_harm",
+        "regulatory_violation"
+      ],
+      "secondary_signals": [
+        "financial_gain",
+        "organized_crime",
+        "high_value_target"
+      ],
+      "threshold": 3.3,
+      "facts": [
+        "Crime can be committed by governments and corporations, not just individuals.",
+        "State and corporate actors may collaborate in ways that produce social harm.",
+        "Some harmful actions are not labeled as crimes due to political or economic power.",
+        "Regulatory systems may fail to prevent or punish powerful offenders.",
+        "Institutional decisions can lead to large-scale harm or victimization.",
+        "Economic and political interests can shape enforcement priorities.",
+        "Powerful organizations may avoid accountability for harmful actions."
+      ]
+    }
+  ]
+}

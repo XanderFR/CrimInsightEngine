@@ -1,0 +1,318 @@
+{
+  "choice_theories": [
+    {
+      "id": "rational_choice",
+      "name": "Rational Choice",
+      "tags": [
+        "decision_making",
+        "offender_choice",
+        "crime_motivation",
+        "planning"
+      ],
+      "keywords": [
+        "decision",
+        "planning",
+        "target",
+        "risk",
+        "reward",
+        "opportunity",
+        "choice",
+        "gain"
+      ],
+      "signal_mapping": [
+        "financial_gain",
+        "target_selection",
+        "getaway_planning",
+        "evasion",
+        "high_value_target"
+      ],
+      "secondary_signals": [
+        "opportunistic_environment",
+        "low_guardianship",
+        "urban_setting"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Offenders make decisions by weighing potential benefits against risks before committing a crime.",
+        "Perceived rewards (e.g., money, status, revenge) increase the likelihood of offending.",
+        "Perceived risks (e.g., arrest, injury, identification) decrease the likelihood of offending.",
+        "Criminal decisions are influenced by situational factors such as time, location, and target vulnerability.",
+        "Offenders may choose targets that appear easier, less protected, or more profitable.",
+        "Crime is more likely when effort is low and reward is immediate.",
+        "Even impulsive crimes can involve quick, situational cost-benefit judgments."
+      ]
+    },
+    {
+      "id": "routine_activities",
+      "name": "Routine Activities",
+      "tags": [
+        "opportunity_structure",
+        "environment",
+        "guardianship",
+        "victim_selection"
+      ],
+      "keywords": [
+        "opportunity",
+        "target",
+        "location",
+        "time",
+        "guardianship",
+        "routine",
+        "public",
+        "environment"
+      ],
+      "signal_mapping": [
+        "low_guardianship",
+        "opportunistic_environment",
+        "target_selection",
+        "outdoor_location",
+        "urban_setting"
+      ],
+      "secondary_signals": [
+        "daytime_operation",
+        "public_space",
+        "random_target"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Crime occurs when three elements converge: a motivated offender, a suitable target, and lack of capable guardianship.",
+        "Suitable targets are those that are visible, accessible, and valuable.",
+        "Absence of guardians includes lack of police presence, security systems, or bystanders.",
+        "Changes in daily routines (e.g., work schedules, travel, nightlife) can increase crime opportunities.",
+        "Crimes are more likely in environments with low surveillance or supervision.",
+        "Public spaces with high traffic but low guardianship can attract opportunistic crime.",
+        "Victims are often targeted based on availability rather than personal characteristics."
+      ]
+    },
+    {
+      "id": "general_deterrence",
+      "name": "General Deterrence",
+      "tags": [
+        "deterrence",
+        "law_enforcement",
+        "punishment",
+        "risk_perception"
+      ],
+      "keywords": [
+        "punishment",
+        "risk",
+        "arrest",
+        "law",
+        "enforcement",
+        "certainty",
+        "penalty"
+      ],
+      "signal_mapping": [
+        "witness_present",
+        "arrest",
+        "law_enforcement"
+      ],
+      "secondary_signals": [
+        "surveillance_awareness",
+        "resistance_to_arrest"
+      ],
+      "threshold": 2.0,
+      "facts": [
+        "Individuals are less likely to commit crimes if they believe punishment is certain.",
+        "Severity of punishment influences decision-making but is less effective without certainty.",
+        "Swift (immediate) punishment increases the deterrent effect.",
+        "Public awareness of punishments can discourage potential offenders.",
+        "If people perceive low risk of being caught, deterrence weakens.",
+        "Highly visible law enforcement presence can reduce crime through perceived risk.",
+        "Legal penalties influence behavior when they are predictable and consistently applied."
+      ]
+    },
+    {
+      "id": "specific_deterrence",
+      "name": "Specific Deterrence",
+      "tags": [
+        "punishment_effect",
+        "recidivism",
+        "individual_deterrence"
+      ],
+      "keywords": [
+        "punishment",
+        "offender",
+        "reoffend",
+        "arrest",
+        "incarceration",
+        "conviction"
+      ],
+      "signal_mapping": [
+        "repeat_offense",
+        "arrest",
+        "charged",
+        "convicted"
+      ],
+      "secondary_signals": [
+        "criminal_history"
+      ],
+      "threshold": 2.0,
+      "facts": [
+        "Punishment aims to prevent an individual offender from reoffending.",
+        "Experiencing arrest or incarceration may discourage future criminal behavior.",
+        "Deterrence is more effective if the punishment is perceived as fair and certain.",
+        "Some offenders may reoffend despite punishment, especially if underlying causes are not addressed.",
+        "Repeat offenders may become less sensitive to punishment over time.",
+        "The impact of punishment varies depending on the offender’s personal circumstances and mindset.",
+        "Rehabilitation and deterrence can interact in influencing future behavior."
+      ]
+    },
+    {
+      "id": "incapacitation",
+      "name": "Incapacitation",
+      "tags": [
+        "crime_prevention",
+        "physical_restriction",
+        "high_risk_offender"
+      ],
+      "keywords": [
+        "arrest",
+        "incarceration",
+        "detention",
+        "restricted",
+        "prevent",
+        "offender"
+      ],
+      "signal_mapping": [
+        "arrest",
+        "incarceration",
+        "detention",
+        "repeat_offense"
+      ],
+      "secondary_signals": [
+        "criminal_history",
+        "law_enforcement"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Crime is reduced by physically preventing offenders from committing further offenses.",
+        "Incarceration removes offenders from society, limiting their opportunity to offend.",
+        "High-rate offenders contribute disproportionately to overall crime rates.",
+        "Selective incapacitation targets individuals assessed as high-risk.",
+        "While incapacitated, offenders cannot commit crimes in the community.",
+        "Crime reduction depends on identifying and detaining the most active offenders.",
+        "Incapacitation does not address underlying causes of criminal behavior."
+      ]
+    },
+    {
+      "id": "situational_crime_prevention",
+      "name": "Situational Crime Prevention",
+      "tags": [
+        "environmental_design",
+        "target_hardening",
+        "opportunity_reduction"
+      ],
+      "keywords": [
+        "environment",
+        "target",
+        "opportunity",
+        "security",
+        "design",
+        "prevention",
+        "access_control",
+        "deterrent"
+      ],
+      "signal_mapping": [
+        "secured_property",
+        "surveillance_present",
+        "restricted_access",
+        "crime_hotspot_modification"
+      ],
+      "secondary_signals": [
+        "lighting",
+        "barriers",
+        "alarm_systems"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Crime can be prevented by altering the environment to reduce opportunities.",
+        "Target hardening, surveillance, and access control can deter offenders.",
+        "Modifying physical spaces can disrupt criminal behavior patterns.",
+        "Preventive measures focus on situations rather than offender traits.",
+        "Situational prevention reduces temptation and ease of committing crime.",
+        "Crime reduction depends on making offenses more difficult, risky, or less rewarding."
+      ]
+    },
+    {
+      "id": "crime_pattern_theory",
+      "name": "Crime Pattern Theory",
+      "tags": [
+        "spatial_analysis",
+        "temporal_patterns",
+        "environmental_influences"
+      ],
+      "keywords": [
+        "location",
+        "time",
+        "pattern",
+        "hotspot",
+        "route",
+        "routine",
+        "familiarity",
+        "predictable_behavior"
+      ],
+      "signal_mapping": [
+        "high_crime_area",
+        "repeat_location",
+        "time_pattern",
+        "target_route"
+      ],
+      "secondary_signals": [
+        "urban_environment",
+        "public_space",
+        "known_territory"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Crime occurs in predictable spatial and temporal patterns.",
+        "Offenders exploit familiar routes, locations, and routines.",
+        "Hotspots emerge where opportunity and offender knowledge intersect.",
+        "Understanding patterns helps anticipate and prevent crime.",
+        "Environmental features and routine movements shape offending behavior.",
+        "Crime is influenced by the convergence of offender awareness and target availability."
+      ]
+    },
+    {
+      "id": "edgework_theory",
+      "name": "Edgework / Risky Lifestyle Theory",
+      "tags": [
+        "thrill_seeking",
+        "psychological_motivation",
+        "adrenaline_crime"
+      ],
+      "keywords": [
+        "risk",
+        "thrill",
+        "excitement",
+        "challenge",
+        "control",
+        "fear_management",
+        "adrenaline",
+        "danger",
+        "experimentation",
+        "lifestyle"
+      ],
+      "signal_mapping": [
+        "high_risk_activity",
+        "adrenaline_seeking",
+        "reckless_behavior",
+        "challenging_targets"
+      ],
+      "secondary_signals": [
+        "thrill_crime",
+        "daring_offense",
+        "youthful_risk_taking"
+      ],
+      "threshold": 2.5,
+      "facts": [
+        "Some individuals commit crimes for the thrill or challenge rather than material gain.",
+        "Risk-taking and managing danger are central motivations.",
+        "Offending can be a form of testing limits or skill.",
+        "Psychological reward, such as adrenaline, drives behavior.",
+        "Edgework explains why some offenders pursue high-risk, high-reward crimes.",
+        "Crime is part of a broader lifestyle that seeks excitement and personal challenge."
+      ]
+    }
+  ]
+}

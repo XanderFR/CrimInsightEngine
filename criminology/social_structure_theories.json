@@ -1,0 +1,424 @@
+{
+  "social_structure_theories": [
+    {
+      "id": "concentric_zones_theory",
+      "name": "Shaw and McKay’s Concentric Zones Theory",
+      "tags": [
+        "social_disorganization",
+        "urban_crime",
+        "community_instability"
+      ],
+      "keywords": [
+        "high_crime_area",
+        "inner_city",
+        "transitional_neighborhood",
+        "population_turnover",
+        "unstable_community",
+        "urban_decay",
+        "run_down_area",
+        "poverty_stricken",
+        "overcrowded",
+        "disorganized_neighborhood"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Crime rates are highest in transitional urban areas with high population turnover.",
+        "Neighborhood instability weakens informal social control.",
+        "Poverty and overcrowding contribute to persistent crime patterns.",
+        "Crime persists in areas despite changes in residents.",
+        "Weak community institutions reduce regulation of behavior."
+      ]
+    },
+    {
+      "id": "social_ecology_theory",
+      "name": "Social Ecology Theory",
+      "tags": [
+        "community_structure",
+        "environmental_crime",
+        "neighborhood_effects"
+      ],
+      "keywords": [
+        "economic_decline",
+        "unemployment",
+        "joblessness",
+        "abandoned_buildings",
+        "neighborhood_decay",
+        "urban_stress",
+        "community_breakdown",
+        "poor_living_conditions",
+        "crime_ridden_area",
+        "lack_of_resources"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Environmental and community conditions influence crime rates.",
+        "Economic decline and unemployment increase likelihood of crime.",
+        "Physical deterioration correlates with disorder and offending.",
+        "Weak social networks reduce community control.",
+        "Local conditions shape both opportunity and behavior."
+      ]
+    },
+    {
+      "id": "anomie_theory",
+      "name": "Anomie Theory",
+      "tags": [
+        "strain",
+        "blocked_opportunities",
+        "goal_pressure"
+      ],
+      "keywords": [
+        "could_not_afford",
+        "lack_of_opportunity",
+        "no_jobs",
+        "financial_struggle",
+        "desperation_for_money",
+        "blocked_success",
+        "failed_to_achieve",
+        "economic_pressure",
+        "turned_to_crime",
+        "illegal_means"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Crime occurs when individuals cannot achieve goals through legitimate means.",
+        "Economic pressure increases likelihood of deviance.",
+        "Blocked opportunities create strain and frustration.",
+        "Some individuals turn to illegal means to achieve success.",
+        "Social inequality contributes to criminal adaptation."
+      ]
+    },
+    {
+      "id": "institutional_anomie_theory",
+      "name": "Institutional Anomie Theory",
+      "tags": [
+        "economic_pressure",
+        "institutional_imbalance",
+        "materialism"
+      ],
+      "keywords": [
+        "money_over_everything",
+        "profit_driven",
+        "financial_success",
+        "material_gain",
+        "economic_pressure",
+        "wealth_focus",
+        "success_at_any_cost",
+        "profit_priority",
+        "financial_motivation",
+        "greed_driven"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Strong focus on financial success can increase crime rates.",
+        "Economic goals dominate other social institutions.",
+        "Material success may justify deviant behavior.",
+        "Institutional imbalance weakens social control.",
+        "Economic pressure shapes motivation and opportunity."
+      ]
+    },
+    {
+      "id": "general_strain_theory",
+      "name": "General Strain Theory",
+      "tags": [
+        "strain",
+        "emotional_trigger",
+        "coping_failure"
+      ],
+      "keywords": [
+        "frustrated",
+        "angry",
+        "upset",
+        "stress",
+        "emotional_distress",
+        "felt_wronged",
+        "treated_unfairly",
+        "loss",
+        "negative_experience",
+        "lashed_out"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Negative emotions like anger and frustration increase likelihood of crime.",
+        "Strain comes from loss, failure, or injustice.",
+        "Poor coping mechanisms increase risk of deviance.",
+        "Crime can be a response to emotional distress.",
+        "Support systems reduce impact of strain."
+      ]
+    },
+    {
+      "id": "relative_deprivation_theory",
+      "name": "Relative Deprivation Theory",
+      "tags": [
+        "inequality",
+        "social_comparison",
+        "resentment"
+      ],
+      "keywords": [
+        "felt_unfair",
+        "not_as_wealthy",
+        "compared_to_others",
+        "resentment",
+        "envy",
+        "inequality",
+        "disparity",
+        "jealous",
+        "others_have_more",
+        "social_gap"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Perceived inequality drives feelings of resentment.",
+        "Crime is more likely when disparities are visible.",
+        "Social comparison increases dissatisfaction.",
+        "Perception of injustice is key driver of behavior.",
+        "Relative deprivation is more influential than absolute poverty."
+      ]
+    },
+    {
+      "id": "focal_concern_theory",
+      "name": "Miller’s Focal Concern Theory",
+      "tags": [
+        "subculture",
+        "risk_behavior",
+        "status"
+      ],
+      "keywords": [
+        "toughness",
+        "respect",
+        "street_reputation",
+        "risk_taking",
+        "thrill",
+        "excitement",
+        "status",
+        "prove_themselves",
+        "dominance",
+        "fearless"
+      ],
+      "weight": 1.1,
+      "threshold": 1.5,
+      "facts": [
+        "Subcultural values emphasize toughness and excitement.",
+        "Status may be gained through deviant behavior.",
+        "Risk-taking is often culturally reinforced.",
+        "Street values may conflict with legal norms.",
+        "Behavior reflects subcultural expectations."
+      ]
+    },
+    {
+      "id": "delinquent_gang_theory",
+      "name": "Cohen’s Theory of Delinquent Gangs",
+      "tags": [
+        "gangs",
+        "peer_group",
+        "status_frustration"
+      ],
+      "keywords": [
+        "gang",
+        "group_of_youths",
+        "peer_group",
+        "group_crime",
+        "together_with_others",
+        "status_frustration",
+        "group_activity",
+        "criminal_group",
+        "youth_group",
+        "peer_pressure"
+      ],
+      "weight": 1.3,
+      "threshold": 1.5,
+      "facts": [
+        "Gangs provide alternative status systems.",
+        "Group behavior reinforces deviance.",
+        "Youth may reject mainstream values.",
+        "Peer approval encourages continued offending.",
+        "Crime can be collective response to exclusion."
+      ]
+    },
+    {
+      "id": "opportunity_theory",
+      "name": "Cloward and Ohlin’s Opportunity Theory",
+      "tags": [
+        "illegitimate_opportunities",
+        "gang_structure",
+        "access"
+      ],
+      "keywords": [
+        "organized_crime_group",
+        "criminal_network",
+        "illegal_opportunity",
+        "access_to_crime",
+        "structured_crime",
+        "learned_methods",
+        "criminal_environment",
+        "available_illegal_paths",
+        "gang_structure",
+        "opportunity_for_crime"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Access to illegitimate opportunities varies.",
+        "Different environments produce different crime types.",
+        "Organized structures enable certain crimes.",
+        "Opportunities influence criminal pathways.",
+        "Social environment shapes behavior."
+      ]
+    },
+    {
+      "id": "culture_conflict_theory",
+      "name": "Sellin’s Culture Conflict Theory",
+      "tags": [
+        "cultural_conflict",
+        "norm_clash",
+        "minority_groups"
+      ],
+      "keywords": [
+        "cultural_difference",
+        "different_norms",
+        "misunderstanding",
+        "immigrant",
+        "minority_group",
+        "norm_conflict",
+        "cultural_clash",
+        "different_values",
+        "not_illegal_in_their_culture",
+        "legal_conflict"
+      ],
+      "weight": 1.1,
+      "threshold": 1.5,
+      "facts": [
+        "Crime can result from conflict between cultural norms.",
+        "Different groups follow different value systems.",
+        "Legal systems reflect dominant culture.",
+        "Norm conflicts lead to misunderstanding and crime.",
+        "Minority groups may experience higher conflict."
+      ]
+    },
+    {
+      "id": "collective_efficacy_theory",
+      "name": "Collective Efficacy Theory",
+      "tags": [
+        "community_cohesion",
+        "informal_social_control",
+        "neighborhood_effects"
+      ],
+      "keywords": [
+        "community_cohesion",
+        "neighbors_trust",
+        "willingness_to_intervene",
+        "informal_control",
+        "social_cohesion",
+        "community_watch",
+        "shared_values",
+        "mutual_trust",
+        "collective_action",
+        "community_support"
+      ],
+      "weight": 1.3,
+      "threshold": 1.6,
+      "facts": [
+        "Crime is lower in communities with strong social cohesion and mutual trust.",
+        "Collective efficacy refers to a community’s willingness to intervene for the common good.",
+        "Informal social control (e.g., neighbors monitoring behavior) reduces crime.",
+        "Even disadvantaged neighborhoods can have low crime if collective efficacy is high.",
+        "Weak social ties reduce the ability to regulate behavior locally."
+      ]
+    },
+    {
+      "id": "broken_windows_theory",
+      "name": "Broken Windows Theory",
+      "tags": [
+        "disorder",
+        "environmental_cues",
+        "crime_escalation"
+      ],
+      "keywords": [
+        "broken_windows",
+        "graffiti",
+        "vandalism",
+        "public_disorder",
+        "neglected_area",
+        "visible_decay",
+        "loitering",
+        "litter",
+        "abandoned_property",
+        "minor_offenses"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Visible signs of disorder can lead to an increase in more serious crime.",
+        "Minor offenses signal that an area is not monitored or controlled.",
+        "Neglected environments encourage further deviance and law-breaking.",
+        "Maintaining order can prevent escalation into more serious crime.",
+        "Perception of disorder influences behavior and community safety."
+      ]
+    },
+    {
+      "id": "underclass_theory",
+      "name": "Underclass Theory",
+      "tags": [
+        "chronic_poverty",
+        "social_exclusion",
+        "structural_inequality"
+      ],
+      "keywords": [
+        "chronic_unemployment",
+        "long_term_poverty",
+        "welfare_dependency",
+        "social_exclusion",
+        "marginalized_group",
+        "lack_of_mobility",
+        "intergenerational_poverty",
+        "economic_isolation",
+        "no_opportunity",
+        "persistent_disadvantage"
+      ],
+      "weight": 1.3,
+      "threshold": 1.6,
+      "facts": [
+        "Crime is linked to long-term structural poverty and social exclusion.",
+        "The underclass experiences persistent lack of access to economic opportunities.",
+        "Intergenerational disadvantage can normalize deviant behavior.",
+        "Limited upward mobility reinforces marginalization.",
+        "Social isolation reduces exposure to conventional norms and opportunities."
+      ]
+    },
+    {
+      "id": "general_subcultural_theory",
+      "name": "General Subcultural Theory",
+      "tags": [
+        "subculture",
+        "group_norms",
+        "deviant_values"
+      ],
+      "keywords": [
+        "subculture",
+        "group_norms",
+        "shared_values",
+        "deviant_norms",
+        "peer_group",
+        "group_identity",
+        "nonconformity",
+        "alternative_values",
+        "status_within_group",
+        "norm_rejection"
+      ],
+      "weight": 1.2,
+      "threshold": 1.5,
+      "facts": [
+        "Crime can emerge from subcultures that promote values different from mainstream society.",
+        "Group norms may support or encourage deviant behavior.",
+        "Individuals conform to the expectations of their social group.",
+        "Subcultures provide identity and status through alternative value systems.",
+        "Conflict between dominant and subcultural values can lead to deviance."
+      ]
+    }
+  ]
+}

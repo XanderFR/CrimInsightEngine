@@ -1,0 +1,318 @@
+{
+  "social_process_theories": {
+    "social_learning_theories": [
+      {
+        "id": "differential_association_theory",
+        "name": "Differential Association Theory",
+        "tags": [
+          "social_learning",
+          "peer_influence",
+          "criminal_networks",
+          "behavior_modeling"
+        ],
+        "keywords": [
+          "peer",
+          "association",
+          "learn",
+          "influence",
+          "network",
+          "behavior",
+          "crime"
+        ],
+        "signal_mapping": [
+          "gang_affiliation",
+          "organized_crime",
+          "co-offending",
+          "criminal_history"
+        ],
+        "secondary_signals": [
+          "repeat_offense",
+          "target_selection"
+        ],
+        "threshold": 2.5,
+        "facts": [
+          "Criminal behavior is learned through interaction with others.",
+          "Individuals adopt attitudes and techniques that favor law violation from close social groups.",
+          "Frequent exposure to pro-criminal beliefs increases likelihood of offending.",
+          "Peer groups play a major role in shaping criminal behavior.",
+          "Learning includes both methods of committing crime and justifications for it.",
+          "Crime is more likely when individuals are surrounded by others who support or engage in deviance.",
+          "Family, friends, and social networks influence attitudes toward law and authority."
+        ]
+      },
+      {
+        "id": "differential_reinforcement_theory",
+        "name": "Differential Reinforcement Theory",
+        "tags": [
+          "behavioral_learning",
+          "reward_and_punishment",
+          "reinforcement",
+          "criminal_motivation"
+        ],
+        "keywords": [
+          "reinforcement",
+          "reward",
+          "punishment",
+          "behavior",
+          "learn",
+          "repeat",
+          "crime"
+        ],
+        "signal_mapping": [
+          "financial_gain",
+          "repeat_offense",
+          "success_of_crime"
+        ],
+        "secondary_signals": [
+          "evasion",
+          "low_guardianship"
+        ],
+        "threshold": 2.5,
+        "facts": [
+          "Behavior is shaped by rewards and punishments experienced over time.",
+          "Criminal behavior is more likely when it is rewarded or goes unpunished.",
+          "Positive reinforcement (e.g., money, status) increases likelihood of repeated offending.",
+          "Lack of punishment or inconsistent consequences weakens deterrence.",
+          "Social approval from peers can reinforce deviant behavior.",
+          "Punishment is less effective if it is delayed or perceived as unfair.",
+          "Individuals learn to repeat behaviors that produce desirable outcomes."
+        ]
+      },
+      {
+        "id": "neutralization_theory",
+        "name": "Neutralization Theory",
+        "tags": [
+          "moral_justification",
+          "cognitive_rationalization",
+          "deviance_management"
+        ],
+        "keywords": [
+          "neutralize",
+          "justify",
+          "rationalize",
+          "moral",
+          "excuse",
+          "crime",
+          "deviance"
+        ],
+        "signal_mapping": [
+          "deception",
+          "fraud",
+          "manipulation"
+        ],
+        "secondary_signals": [
+          "coercion",
+          "extortion"
+        ],
+        "threshold": 2.3,
+        "facts": [
+          "Offenders justify their actions to reduce guilt and maintain self-image.",
+          "Common techniques include denying responsibility, denying harm, and blaming the victim.",
+          "Individuals may temporarily suspend moral beliefs to commit crimes.",
+          "Criminal behavior can occur without full rejection of societal norms.",
+          "Offenders often rationalize actions as acceptable under the circumstances.",
+          "Youth offenders frequently use neutralizations to justify deviance.",
+          "Moral conflict is managed through cognitive justifications before or after the act."
+        ]
+      }
+    ],
+    "social_control_theories": [
+      {
+        "id": "control_theory",
+        "name": "Hirschi’s Control Theory",
+        "tags": [
+          "social_bonds",
+          "behavior_restraint",
+          "attachment",
+          "norm_compliance"
+        ],
+        "keywords": [
+          "control",
+          "bond",
+          "attachment",
+          "commitment",
+          "involvement",
+          "norms",
+          "restraint"
+        ],
+        "signal_mapping": [
+          "repeat_offense",
+          "impulsivity",
+          "low_guardianship"
+        ],
+        "secondary_signals": [
+          "random_target",
+          "youth"
+        ],
+        "threshold": 2.6,
+        "facts": [
+          "Strong social bonds reduce the likelihood of criminal behavior.",
+          "Key bonds include attachment, commitment, involvement, and belief.",
+          "Weak attachment to family or peers increases risk of deviance.",
+          "Low commitment to conventional goals (e.g., education, career) increases offending risk.",
+          "Lack of involvement in structured activities creates opportunities for crime.",
+          "Weak belief in social norms reduces compliance with laws.",
+          "Crime is more likely when individuals feel disconnected from society."
+        ]
+      },
+      {
+        "id": "self_control_theory",
+        "name": "Self-Control Theory",
+        "tags": [
+          "impulsivity",
+          "individual_traits",
+          "early_socialization",
+          "risk_taking"
+        ],
+        "keywords": [
+          "self_control",
+          "impulsivity",
+          "risk",
+          "immediate",
+          "gratification",
+          "behavior",
+          "control"
+        ],
+        "signal_mapping": [
+          "impulsivity",
+          "risk_taking",
+          "repeat_offense",
+          "immediate_gratification"
+        ],
+        "secondary_signals": [
+          "low_guardianship",
+          "youth"
+        ],
+        "threshold": 2.6,
+        "facts": [
+          "Crime is primarily the result of low self-control developed in early childhood.",
+          "Individuals with low self-control tend to be impulsive, risk-seeking, and short-sighted.",
+          "Criminal acts often provide immediate gratification with little consideration of long-term consequences.",
+          "Effective parenting and early socialization are key to developing self-control.",
+          "Low self-control is associated with a wide range of deviant behaviors, not just crime.",
+          "Opportunities for crime interact with individual levels of self-control.",
+          "People with high self-control are less likely to engage in criminal or risky behavior."
+        ]
+      },
+      {
+        "id": "social_disorganization_theory",
+        "name": "Social Disorganization Theory",
+        "tags": [
+          "community",
+          "environment",
+          "social_structure",
+          "neighborhood_effects"
+        ],
+        "keywords": [
+          "community",
+          "neighborhood",
+          "disorganization",
+          "instability",
+          "environment",
+          "structure",
+          "poverty"
+        ],
+        "signal_mapping": [
+          "urban_decay",
+          "residential_instability",
+          "community_disorganization",
+          "high_crime_area"
+        ],
+        "secondary_signals": [
+          "low_guardianship",
+          "peer_group"
+        ],
+        "threshold": 2.8,
+        "facts": [
+          "Crime is more likely in communities with weak social institutions and limited social cohesion.",
+          "Neighborhoods with high poverty, mobility, and instability experience higher crime rates.",
+          "Breakdown of informal social control leads to increased deviance.",
+          "Community disorganization reduces the ability to regulate behavior effectively.",
+          "Social networks and local institutions play a key role in maintaining order.",
+          "Crime is influenced by environmental and structural conditions rather than just individual traits.",
+          "Disorganized areas often lack resources to prevent or respond to crime."
+        ]
+      }
+    ],
+    "social_reaction_theories": [
+      {
+        "id": "labelling_theory",
+        "name": "Labelling Theory",
+        "tags": [
+          "stigma",
+          "identity",
+          "social_reaction",
+          "secondary_deviance"
+        ],
+        "keywords": [
+          "label",
+          "stigma",
+          "identity",
+          "reaction",
+          "society",
+          "deviance",
+          "criminalize"
+        ],
+        "signal_mapping": [
+          "arrest",
+          "charged",
+          "convicted",
+          "criminal_history"
+        ],
+        "secondary_signals": [
+          "repeat_offense",
+          "law_enforcement"
+        ],
+        "threshold": 2.5,
+        "facts": [
+          "Being labeled as deviant can influence a person’s identity and behavior.",
+          "Official intervention (e.g., arrest, conviction) can reinforce criminal identity.",
+          "Stigmatization can limit access to conventional opportunities like employment.",
+          "Individuals may internalize labels and continue offending (secondary deviance).",
+          "Social reactions to behavior can be more influential than the behavior itself.",
+          "Marginalized groups are more likely to be labeled and monitored.",
+          "Negative labels can lead to exclusion and increased association with deviant groups."
+        ]
+      },
+      {
+        "id": "reintegrative_shaming_theory",
+        "name": "Reintegrative Shaming Theory",
+        "tags": [
+          "social_reaction",
+          "shame",
+          "reintegration",
+          "social_control"
+        ],
+        "keywords": [
+          "shame",
+          "reintegration",
+          "stigma",
+          "community",
+          "reaction",
+          "offender",
+          "label"
+        ],
+        "signal_mapping": [
+          "public_shaming",
+          "community_response",
+          "reintegration",
+          "apology"
+        ],
+        "secondary_signals": [
+          "law_enforcement",
+          "family"
+        ],
+        "threshold": 2.7,
+        "facts": [
+          "Shaming can reduce crime if it is reintegrative rather than stigmatizing.",
+          "Reintegrative shaming condemns the act but supports the offender’s return to society.",
+          "Disintegrative shaming (stigmatization) can increase deviance and exclusion.",
+          "Community involvement plays a key role in successful reintegration.",
+          "Strong social bonds can be restored through forgiveness and accountability.",
+          "Negative labeling without reintegration increases the likelihood of reoffending.",
+          "Effective social responses balance accountability with social support."
+        ]
+      }
+    ]
+  }
+}

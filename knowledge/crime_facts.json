@@ -1,0 +1,994 @@
+{
+  "tactics": [
+    {
+      "id": "coercion",
+      "description": "Using threats, intimidation, or force to compel compliance, influence behavior, or gain access to property or information.",
+      "tags": [
+        "robbery",
+        "extortion",
+        "violent",
+        "organized_crime"
+      ],
+      "keywords": [
+        "demanded",
+        "threatened",
+        "forced",
+        "intimidated",
+        "coerced",
+        "menaced"
+      ]
+    },
+    {
+      "id": "deception",
+      "description": "Misleading victims or authorities to gain advantage, steal assets, or avoid detection.",
+      "tags": [
+        "fraud",
+        "cybercrime",
+        "financial",
+        "organized_crime"
+      ],
+      "keywords": [
+        "scam",
+        "fraud",
+        "fake",
+        "impersonation",
+        "forged",
+        "misrepresented",
+        "hoax"
+      ]
+    },
+    {
+      "id": "surprise_attack",
+      "description": "Attacking unexpectedly to prevent resistance or escape, often involving violence or armed assault.",
+      "tags": [
+        "assault",
+        "homicide",
+        "violent",
+        "armed_robbery"
+      ],
+      "keywords": [
+        "ambushed",
+        "suddenly",
+        "unexpectedly",
+        "caught_off_guard",
+        "pounced"
+      ]
+    },
+    {
+      "id": "forced_entry",
+      "description": "Gaining entry through physical force, bypassing locks, or breaking barriers to access property or victims.",
+      "tags": [
+        "burglary",
+        "theft",
+        "robbery"
+      ],
+      "keywords": [
+        "broke into",
+        "forced entry",
+        "smashed",
+        "pried open",
+        "kicked down"
+      ]
+    },
+    {
+      "id": "social_engineering",
+      "description": "Manipulating individuals or systems into revealing sensitive information or performing actions they normally would not.",
+      "tags": [
+        "cybercrime",
+        "fraud",
+        "financial"
+      ],
+      "keywords": [
+        "phishing",
+        "email scam",
+        "password",
+        "pretexting",
+        "spoofing",
+        "manipulated"
+      ]
+    },
+    {
+      "id": "use_of_disguise",
+      "description": "Concealing identity using masks, clothing, or false credentials to avoid detection or capture.",
+      "tags": [
+        "robbery",
+        "organized_crime",
+        "identity_concealment"
+      ],
+      "keywords": [
+        "mask",
+        "balaclava",
+        "disguise",
+        "hood",
+        "costume",
+        "false_identity"
+      ]
+    },
+    {
+      "id": "getaway_planning",
+      "description": "Strategically planning escape routes, vehicles, or diversions to avoid law enforcement after a crime.",
+      "tags": [
+        "robbery",
+        "theft",
+        "organized_crime"
+      ],
+      "keywords": [
+        "fled",
+        "escape",
+        "getaway",
+        "evaded",
+        "route",
+        "vehicle_switch"
+      ]
+    },
+    {
+      "id": "target_selection",
+      "description": "Choosing victims or locations based on vulnerability, value, or opportunity to maximize gain or minimize risk.",
+      "tags": [
+        "general",
+        "robbery",
+        "fraud",
+        "organized_crime"
+      ],
+      "keywords": [
+        "targeted",
+        "selected",
+        "approached",
+        "prey",
+        "focus",
+        "preferred"
+      ]
+    },
+    {
+      "id": "sexual_contact",
+      "description": "Direct sexual interaction or abuse involving a victim.",
+      "tags": [
+        "sexual_crime",
+        "assault"
+      ],
+      "keywords": [
+        "sexual contact",
+        "forcible touching",
+        "molestation"
+      ]
+    },
+    {
+      "id": "grooming",
+      "description": "Building trust with a victim (often minor) for exploitation.",
+      "tags": [
+        "sexual_crime"
+      ],
+      "keywords": [
+        "grooming",
+        "lured",
+        "befriended",
+        "manipulated"
+      ]
+    },
+    {
+      "id": "identity_fraud",
+      "description": "Using stolen or fake identity for financial gain.",
+      "tags": [
+        "fraud",
+        "financial"
+      ],
+      "keywords": [
+        "identity theft",
+        "stolen identity",
+        "fake identity"
+      ]
+    },
+    {
+      "id": "account_takeover",
+      "description": "Unauthorized access and control of accounts.",
+      "tags": [
+        "cybercrime",
+        "fraud"
+      ],
+      "keywords": [
+        "hacked account",
+        "unauthorized access",
+        "account takeover"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "knife",
+      "description": "Bladed weapon used for threat, harm, or coercion during a crime.",
+      "tags": [
+        "violent",
+        "robbery",
+        "assault"
+      ],
+      "keywords": [
+        "knife",
+        "blade",
+        "dagger",
+        "cutting_tool"
+      ]
+    },
+    {
+      "id": "firearm",
+      "description": "Gun used to threaten, harm, or commit lethal attacks.",
+      "tags": [
+        "violent",
+        "homicide",
+        "armed_robbery"
+      ],
+      "keywords": [
+        "gun",
+        "pistol",
+        "rifle",
+        "handgun",
+        "firearm",
+        "shotgun"
+      ]
+    },
+    {
+      "id": "taser",
+      "description": "Electroshock device used to incapacitate or subdue victims.",
+      "tags": [
+        "violent",
+        "law_enforcement",
+        "robbery"
+      ],
+      "keywords": [
+        "taser",
+        "stun gun",
+        "shock_device"
+      ]
+    },
+    {
+      "id": "vehicle",
+      "description": "Used for transportation, theft, escape, or as a weapon in vehicular attacks.",
+      "tags": [
+        "robbery",
+        "theft",
+        "organized_crime",
+        "vehicular_attack"
+      ],
+      "keywords": [
+        "car",
+        "vehicle",
+        "truck",
+        "van",
+        "getaway_car",
+        "stolen_vehicle"
+      ]
+    },
+    {
+      "id": "computer",
+      "description": "Device used in digital crimes, fraud, identity theft, or hacking operations.",
+      "tags": [
+        "cybercrime",
+        "fraud",
+        "financial"
+      ],
+      "keywords": [
+        "computer",
+        "laptop",
+        "server",
+        "network",
+        "device",
+        "hacking_tool"
+      ]
+    },
+    {
+      "id": "accelerant",
+      "description": "Material used to start or intensify a fire during arson or property damage crimes.",
+      "tags": [
+        "arson",
+        "property_damage",
+        "criminal_damage"
+      ],
+      "keywords": [
+        "gasoline",
+        "fuel",
+        "accelerant",
+        "ignitable_liquid"
+      ]
+    },
+    {
+      "id": "explosives",
+      "description": "Used to destroy property or harm individuals through controlled or improvised detonations.",
+      "tags": [
+        "terrorism",
+        "violent",
+        "property_damage"
+      ],
+      "keywords": [
+        "bomb",
+        "explosive",
+        "IED",
+        "detonation",
+        "blast"
+      ]
+    },
+    {
+      "id": "online_platform",
+      "description": "Digital platform used to commit or facilitate crime.",
+      "tags": [
+        "cybercrime",
+        "fraud"
+      ],
+      "keywords": [
+        "website",
+        "app",
+        "social media",
+        "platform"
+      ]
+    }
+  ],
+  "motivations": [
+    {
+      "id": "financial_gain",
+      "description": "Criminal actions driven by desire for money, valuables, or material assets.",
+      "tags": [
+        "robbery",
+        "fraud",
+        "theft",
+        "organized_crime"
+      ],
+      "keywords": [
+        "money",
+        "cash",
+        "profit",
+        "steal",
+        "embezzle",
+        "gain",
+        "loot"
+      ]
+    },
+    {
+      "id": "revenge",
+      "description": "Actions motivated by retaliation, personal grudges, or retribution.",
+      "tags": [
+        "violent",
+        "homicide",
+        "assault"
+      ],
+      "keywords": [
+        "revenge",
+        "retaliation",
+        "payback",
+        "grudge"
+      ]
+    },
+    {
+      "id": "power_control",
+      "description": "Desire to dominate, intimidate, or exercise control over victims.",
+      "tags": [
+        "violent",
+        "sexual_crime",
+        "domination"
+      ],
+      "keywords": [
+        "control",
+        "force",
+        "dominate",
+        "manipulate",
+        "intimidate"
+      ]
+    },
+    {
+      "id": "sexual_gratification",
+      "description": "Crimes motivated by sexual desire or compulsions.",
+      "tags": [
+        "sexual_crime",
+        "assault"
+      ],
+      "keywords": [
+        "sexual",
+        "assault",
+        "molestation",
+        "rape",
+        "gratification"
+      ]
+    },
+    {
+      "id": "emotional_distress",
+      "description": "Acts driven by anger, frustration, or psychological stress.",
+      "tags": [
+        "general",
+        "violent",
+        "assault"
+      ],
+      "keywords": [
+        "angry",
+        "distressed",
+        "desperate",
+        "upset",
+        "frustrated"
+      ]
+    },
+    {
+      "id": "ideological",
+      "description": "Acts driven by extremist beliefs, political motives, or ideology.",
+      "tags": [
+        "organized_crime",
+        "terrorism"
+      ],
+      "keywords": [
+        "ideology",
+        "extremist",
+        "radical",
+        "belief",
+        "political"
+      ]
+    }
+  ],
+  "behavior_patterns": [
+    {
+      "id": "evasion",
+      "description": "Avoiding capture, identification, or detection by authorities or witnesses.",
+      "tags": [
+        "general",
+        "robbery",
+        "theft",
+        "organized_crime"
+      ],
+      "keywords": [
+        "fled",
+        "escaped",
+        "ran",
+        "evaded",
+        "hid"
+      ]
+    },
+    {
+      "id": "surveillance_awareness",
+      "description": "Taking precautions to avoid being recorded or tracked.",
+      "tags": [
+        "organized_crime",
+        "robbery",
+        "cybercrime"
+      ],
+      "keywords": [
+        "no license plate",
+        "covered face",
+        "avoided cameras",
+        "masked"
+      ]
+    },
+    {
+      "id": "aggression",
+      "description": "Use of force, hostility, or physical attacks toward victims or law enforcement.",
+      "tags": [
+        "violent",
+        "assault",
+        "homicide"
+      ],
+      "keywords": [
+        "attacked",
+        "assaulted",
+        "pushed",
+        "hit",
+        "struck"
+      ]
+    },
+    {
+      "id": "impulsivity",
+      "description": "Unplanned, spontaneous actions that increase risk or unpredictability.",
+      "tags": [
+        "general",
+        "violent",
+        "robbery"
+      ],
+      "keywords": [
+        "suddenly",
+        "without warning",
+        "spur-of-the-moment",
+        "rash"
+      ]
+    },
+    {
+      "id": "manipulation",
+      "description": "Psychological influence over victim behavior.",
+      "tags": [
+        "fraud",
+        "sexual_crime"
+      ],
+      "keywords": [
+        "manipulated",
+        "pressured",
+        "influenced"
+      ]
+    },
+    {
+      "id": "coercive_control",
+      "description": "Ongoing domination or control over a victim.",
+      "tags": [
+        "violent",
+        "sexual_crime"
+      ],
+      "keywords": [
+        "controlled",
+        "dominated",
+        "isolated"
+      ]
+    }
+  ],
+  "targeting": [
+    {
+      "id": "high_value_target",
+      "description": "Selecting victims or property for maximum financial or strategic value.",
+      "tags": [
+        "robbery",
+        "fraud",
+        "organized_crime"
+      ],
+      "keywords": [
+        "bank",
+        "cash",
+        "valuable",
+        "luxury",
+        "high_end",
+        "precious"
+      ]
+    },
+    {
+      "id": "low_guardianship",
+      "description": "Choosing targets that are poorly protected or unsupervised.",
+      "tags": [
+        "theft",
+        "burglary",
+        "robbery"
+      ],
+      "keywords": [
+        "unattended",
+        "no security",
+        "isolated",
+        "unguarded"
+      ]
+    },
+    {
+      "id": "random_target",
+      "description": "Victim or property is selected arbitrarily without prior pattern.",
+      "tags": [
+        "violent",
+        "assault"
+      ],
+      "keywords": [
+        "random",
+        "unknown",
+        "anyone",
+        "stranger"
+      ]
+    }
+  ],
+  "contextual_factors": [
+    {
+      "id": "daytime_operation",
+      "description": "Crime occurs during daylight hours, which may affect detection and risk.",
+      "tags": [
+        "general",
+        "robbery",
+        "burglary"
+      ],
+      "keywords": [
+        "morning",
+        "afternoon",
+        "p.m.",
+        "daylight",
+        "sunlight"
+      ]
+    },
+    {
+      "id": "urban_setting",
+      "description": "Crime takes place in city or densely populated areas with higher anonymity or opportunity.",
+      "tags": [
+        "general",
+        "robbery",
+        "assault"
+      ],
+      "keywords": [
+        "street",
+        "intersection",
+        "city",
+        "downtown",
+        "metropolitan"
+      ]
+    },
+    {
+      "id": "opportunistic_environment",
+      "description": "Environment provides easy access, weak security, or unguarded opportunity.",
+      "tags": [
+        "general",
+        "theft",
+        "burglary"
+      ],
+      "keywords": [
+        "opportunity",
+        "accessible",
+        "unguarded",
+        "easy_target"
+      ]
+    },
+    {
+      "id": "indoor_location",
+      "description": "Crime takes place inside a building or enclosed space.",
+      "tags": [
+        "general",
+        "burglary",
+        "assault"
+      ],
+      "keywords": [
+        "apartment",
+        "house",
+        "office",
+        "warehouse",
+        "indoor"
+      ]
+    },
+    {
+      "id": "outdoor_location",
+      "description": "Crime occurs in open public or private spaces.",
+      "tags": [
+        "general",
+        "assault",
+        "robbery"
+      ],
+      "keywords": [
+        "street",
+        "park",
+        "alley",
+        "parking lot",
+        "outdoor"
+      ]
+    }
+  ],
+  "post_crime": [
+    {
+      "id": "fleeing",
+      "description": "Leaving the scene to avoid arrest or confrontation.",
+      "tags": [
+        "general",
+        "robbery",
+        "theft"
+      ],
+      "keywords": [
+        "fled",
+        "escaped",
+        "ran",
+        "evaded"
+      ]
+    },
+    {
+      "id": "concealment",
+      "description": "Hiding identity, evidence, or stolen property to prevent detection.",
+      "tags": [
+        "organized_crime",
+        "violent",
+        "robbery"
+      ],
+      "keywords": [
+        "mask",
+        "hidden",
+        "no license plate",
+        "disposed",
+        "covered"
+      ]
+    },
+    {
+      "id": "resistance_to_arrest",
+      "description": "Physical or verbal opposition when confronted by law enforcement.",
+      "tags": [
+        "general",
+        "violent"
+      ],
+      "keywords": [
+        "resisted",
+        "struggled",
+        "fought",
+        "refused"
+      ]
+    },
+    {
+      "id": "return_to_scene",
+      "description": "Returning to the crime scene for secondary purpose (retrieving items, checking aftermath).",
+      "tags": [
+        "general",
+        "theft",
+        "organized_crime"
+      ],
+      "keywords": [
+        "returned",
+        "came_back",
+        "visited_again"
+      ]
+    }
+  ],
+  "offender_profile": [
+    {
+      "id": "age_range",
+      "description": "Approximate age range of the offender(s).",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "teen",
+        "young_adult",
+        "adult",
+        "middle_aged"
+      ]
+    },
+    {
+      "id": "gender",
+      "description": "Identified gender of offender(s).",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "male",
+        "female",
+        "unknown"
+      ]
+    },
+    {
+      "id": "criminal_history",
+      "description": "Prior offenses, arrests, or known criminal affiliations.",
+      "tags": [
+        "general",
+        "organized_crime"
+      ],
+      "keywords": [
+        "repeat_offender",
+        "known_criminal",
+        "gang_member"
+      ]
+    },
+    {
+      "id": "gang_affiliation",
+      "description": "Links to criminal organizations or syndicates.",
+      "tags": [
+        "organized_crime",
+        "gang"
+      ],
+      "keywords": [
+        "gang",
+        "syndicate",
+        "cartel",
+        "mafia"
+      ]
+    }
+  ],
+  "victim_profile": [
+    {
+      "id": "age_group",
+      "description": "Approximate age of victim(s).",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "child",
+        "teen",
+        "adult",
+        "elderly"
+      ]
+    },
+    {
+      "id": "relationship_to_offender",
+      "description": "Relationship between victim and offender.",
+      "tags": [
+        "general",
+        "sexual_crime",
+        "assault"
+      ],
+      "keywords": [
+        "stranger",
+        "acquaintance",
+        "family",
+        "intimate_partner",
+        "unknown"
+      ]
+    },
+    {
+      "id": "occupation_or_role",
+      "description": "Role of victim, if relevant (business owner, employee, student).",
+      "tags": [
+        "general",
+        "fraud",
+        "robbery"
+      ],
+      "keywords": [
+        "business_owner",
+        "employee",
+        "student",
+        "civilian",
+        "customer"
+      ]
+    },
+    {
+      "id": "vulnerability",
+      "description": "Victim has reduced ability to protect themselves.",
+      "tags": [
+        "general",
+        "sexual_crime"
+      ],
+      "keywords": [
+        "minor",
+        "disabled",
+        "elderly",
+        "vulnerable"
+      ]
+    }
+  ],
+  "crime_outcome": [
+    {
+      "id": "financial_loss",
+      "description": "Estimated financial impact of the crime.",
+      "tags": [
+        "financial",
+        "robbery",
+        "fraud"
+      ],
+      "keywords": [
+        "high",
+        "moderate",
+        "low",
+        "minimal",
+        "none"
+      ]
+    },
+    {
+      "id": "physical_harm",
+      "description": "Extent of injury or harm caused to victims.",
+      "tags": [
+        "violent",
+        "assault",
+        "homicide"
+      ],
+      "keywords": [
+        "none",
+        "minor",
+        "moderate",
+        "severe",
+        "fatal"
+      ]
+    },
+    {
+      "id": "property_damage",
+      "description": "Level of destruction or damage to property.",
+      "tags": [
+        "property",
+        "arson",
+        "vandalism"
+      ],
+      "keywords": [
+        "none",
+        "minor",
+        "moderate",
+        "severe",
+        "total"
+      ]
+    }
+  ],
+  "law_enforcement_interaction": [
+    {
+      "id": "arrested_on_scene",
+      "description": "Whether the offender was apprehended immediately at the scene.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "yes",
+        "no",
+        "partial"
+      ]
+    },
+    {
+      "id": "witness_present",
+      "description": "Presence of witnesses during the crime.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    {
+      "id": "report_filed",
+      "description": "Whether the incident was officially reported to authorities.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "yes",
+        "no",
+        "pending"
+      ]
+    }
+  ],
+  "legal_process": [
+    {
+      "id": "arrest",
+      "description": "Law enforcement detains or apprehends a suspect.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "arrested",
+        "taken into custody",
+        "apprehended"
+      ]
+    },
+    {
+      "id": "charged",
+      "description": "Formal accusations filed against a suspect.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "charged",
+        "indicted",
+        "accused"
+      ]
+    },
+    {
+      "id": "convicted",
+      "description": "Suspect found guilty in court.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "convicted",
+        "found guilty"
+      ]
+    },
+    {
+      "id": "sentenced",
+      "description": "Punishment assigned after conviction.",
+      "tags": [
+        "general"
+      ],
+      "keywords": [
+        "sentenced",
+        "prison",
+        "jail",
+        "years"
+      ]
+    }
+  ],
+  "temporal_patterns": [
+    {
+      "id": "repeated_offense",
+      "description": "Crime occurred multiple times over a period.",
+      "tags": [
+        "general",
+        "organized_crime"
+      ],
+      "keywords": [
+        "multiple times",
+        "on several occasions",
+        "repeatedly"
+      ]
+    },
+    {
+      "id": "long_term_activity",
+      "description": "Criminal activity persisted over extended time.",
+      "tags": [
+        "organized_crime"
+      ],
+      "keywords": [
+        "over months",
+        "over years",
+        "ongoing"
+      ]
+    },
+    {
+      "id": "escalation",
+      "description": "Criminal behavior increased in severity.",
+      "tags": [
+        "violent"
+      ],
+      "keywords": [
+        "escalated",
+        "increasingly",
+        "worsened"
+      ]
+    }
+  ]
+}
